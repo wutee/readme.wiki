@@ -1,5 +1,3 @@
-## Aktorzy
-
 **1. Klient** zamawia jedzenie za pośrednictwem systemu oraz dokonuje za nie zapłaty. Ma możliwość wyrażenia opinii dot. realizacji zamówienia.
  
 **2. Klient zarejestrowany** - zarejestrował się za pośrednictwem systemu, żeby uzyskać z tego tytułu jakieś korzyści, np. zdobycie a następnie wykorzystanie punktów lojalnościowych
