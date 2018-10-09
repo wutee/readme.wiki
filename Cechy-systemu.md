@@ -1,55 +1,79 @@
 ## System musi
 
-1.  pozwalać klientowi na złożenie zamówienia
-2.  umożliwiać zweryfikowanie menu oraz cen
-3.  umożliwiać wybranie sposobu płatności
-4.  umożliwiać wybranie odpowiedniej restauracji
-5.  wykonywać przekierowanie do bezpiecznego systemu bankowego
-6.  pozwalać klientowi na ocenianie realizacji zamówienia
-7.  pozwalać na zgłoszenie reklamacji
-8.  pozwalać klientowi na weryfikację stanu zamówienia
-9.  pozwalać menedżerowi sieci na zarządzanie restauracjami
-10.  pozwalać na dodanie restauracji
-11.  pozwalać na usunięcie restauracji
-12.  pozwalać na edycję danych restauracji
-13.  pozwalać menedżerowi sieci na modyfikację menu
-14.  umożliwiać menedżerowi sieci zarządzanie pracownikami restauracji
-15.  umożliwiać przydzielanie pracownika do restauracji
-16.  umożliwiać dodawanie pracownika do bazy
-17.  umożliwiać zwalnianie pracownika
-18.  umożliwiać menedżerowi sieci zarządzanie partnerami biznesowymi
-19.  umożliwiać menedżerowi sieci zarządzanie finansami sieci restauracji
-20.  pozwalać menedżerowi restauracji oraz szefowi kuchni na zarządzanie zamówieniami
-21.  pozwalać na odrzucenie zamówienia
-22.  pozwalać na przeniesienie zamówienia do innej restauracji
-23.  umożliwiać weryfikację listy podjętych zamówień
-24.  umożliwiać weryfikację listy dostępnych do podjęcia zamówień
-25.  pozwalać menedżerowi restauracji na zarządzanie dostawcami
-26.  pozwalać na przydzielenie dostawcy określonego zamówienia wraz z adresem dostawy
-27.  pozwalać szefowi kuchni oraz menedżerowi restauracji na zarządzanie zaopatrzeniem
-28.  umożliwiać szefowi kuchni zgłoszenie zapotrzebowania na produkty
-29.  umożliwiać menedżerowi restauracji zamawianie dostaw na produkty
-30.  umożliwiać dostawcy wyświetlenie zamówień do zrealizowania
-31.  umożliwiać dostawcy kontakt z klientem
-32.  gwarantować bezpieczeństwo transakcji pieniężnych
+### Klient 
+ * pozwalać klientowi na złożenie zamówienia
+ * umożliwiać zweryfikowanie menu oraz cen.
+ * umożliwiać wybranie sposobu płatności.
+ * umożliwiać wybranie odpowiedniej restauracji.
+ * pozwalać klientowi na ocenianie realizacji zamówienia.
+ * pozwalać na zgłoszenie reklamacji.
+ * pozwalać klientowi na weryfikację stanu zamówienia.
+ * gwarantować ochronę danych klienta.
+ * gwarantować bezpieczeństwo transakcji pieniężnych.
+
+### Meneder sieci
+ * pozwalać menedżerowi sieci na zarządzanie restauracjami.
+ * pozwalać na dodanie restauracji.
+ * pozwalać na usunięcie restauracji.
+ * pozwalać na edycję danych restauracji.
+ * pozwalać menedżerowi sieci na modyfikację menu.
+ * umożliwiać menedżerowi sieci zarządzanie pracownikami restauracji.
+ * umożliwiać przydzielanie pracownika do restauracji.
+ * umożliwiać dodawanie pracownika do bazy.
+ * umożliwiać zwalnianie pracownika.
+ * umożliwiać menedżerowi sieci zarządzanie partnerami biznesowymi.
+ * umożliwiać menedżerowi sieci zarządzanie finansami sieci restauracji.
+
+### Menedżer restauracji, szef kuchni 
+ * pozwalać menedżerowi restauracji oraz szefowi kuchni na zarządzanie zamówieniami.
+ * umożliwiać weryfikację listy podjętych zamówień.
+ * umożliwiać weryfikację listy dostępnych do podjęcia zamówień.
+ * pozwalać szefowi kuchni oraz menedżerowi restauracji na zarządzanie zaopatrzeniem.
+
+### Menedżer restauracji 
+ * pozwalać na przeniesienie zamówienia do innej restauracji.
+ * pozwalać menedżerowi restauracji na zarządzanie dostawcami.
+ * pozwalać na przydzielenie dostawcy określonego zamówienia wraz z adresem dostawy.
+ * umożliwiać menedżerowi restauracji zamawianie dostaw na produkty.
+
+### Szef kuchni 
+ * pozwalać na odrzucenie zamówienia.
+ * umożliwiać szefowi kuchni zgłoszenie zapotrzebowania na produkty.
+
+### Dostawca
+ * umożliwiać dostawcy wyświetlenie zamówień do zrealizowania.
+ * umożliwiać dostawcy kontakt z klientem.
+
+### Wszyscy 
+ * być dostępny w polskie i angielskiej wersji językowej.
+ * wykonywać przekierowanie do bezpiecznego systemu bankowego.
+ * pozwalać na zgłaszanie błędów aplikacji.
 
 ## System powinien
 
-1. bezproblemowo działać w najpopularniejszych przeglądarkach
-2. bezproblemowo działać na platformach mobilnych Android oraz iOS
-3. gwarantować szybki przepływ komunikatów między klientem i restauracją
-4. umożliwiać wybranie predefiniowanego zestawu
-5. umożliwiać wykorzystanie punktów lojalnościowych
-6. umożliwiać wprowadzenie kodu rabatowego
-7. umożliwiać przekazanie dodatkowych informacji dostawcy
-8. pozwalać klientowi na zmodyfikowanie zamówienia
-9. przyznawać punkty lojalnościowe zarejestrowanemu klientowi po zrealizowaniu zamówienia
-10. umożliwiać wyrażenie szczegółowej opinii
-11. umożliwiać obserwowanie pozycji dostawcy na mapie
-12. pozwalać klientowi na zarejestrowanie się
-13. pozwalać klientowi zarejestrowanemu na zarządzanie profilem
-14. pozwalać na wyświetlenie historii zamówień
-15. pozwalać na ustawienie adresu dostawy
-16. pozwalać na ustawienie sposobu płatności
-17. pozwalać na wyświetlenie bilansu punktów lojalnościowych
-18. umożliwiać ogłaszanie rekrutacji na pracownika
+### Klient 
+
+ * umożliwiać wybranie predefiniowanego zestawu.
+ * umożliwiać wprowadzenie kodu rabatowego.
+ * umożliwiać przekazanie dodatkowych informacji dostawcy.
+ * pozwalać klientowi na zmodyfikowanie zamówienia.
+ * umożliwiać obserwowanie pozycji dostawcy na mapie.
+ * pozwalać klientowi na zarejestrowanie się.
+ * umożliwiać wyrażenie szczegółowej opinii.
+ * gwarantować szybki przepływ komunikatów między klientem i restauracją
+
+### Klient (zarejestrowany)
+ * umożliwiać wykorzystanie punktów lojalnościowych.
+ * przyznawać punkty lojalnościowe zarejestrowanemu klientowi po zrealizowaniu zamówienia.
+ * pozwalać klientowi zarejestrowanemu na zarządzanie profilem.
+ * pozwalać na wyświetlenie historii zamówień.
+ * pozwalać na ustawienie adresu dostawy.
+ * pozwalać na ustawienie sposobu płatności.
+ * pozwalać na wyświetlenie bilansu punktów lojalnościowych.
+
+### Wszyscy
+ * bezproblemowo działać w najpopularniejszych przeglądarkach: Google Chrome, Mozilla Firefox, Opera, IE, Microsoft Edge, Safari.
+ * bezproblemowo działać na platformach mobilnych Android oraz iOS.
+
+### Menedżer sieci 
+ * umożliwiać ogłaszanie rekrutacji na pracownika.
