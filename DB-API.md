@@ -1,3 +1,7 @@
+### Dokumentacja
+
+🚀 🔥 [**Xmysql** : One command to generate REST APIs for any MySql database](https://github.com/o1lab/xmysql/blob/master/README.md)
+
 ### Podstawowy interfejs
 
 | Metoda    | URL                              |                                                       |
@@ -16,5 +20,3 @@
 | GET       | /api/tableName/count             | Count number of rows in a table                        |
 | GET       | /api/tableName/distinct          | Distinct row(s) in table - /api/tableName/distinct?_fields=col1|
 | GET       | /api/tableName/:id/exists        | True or false whether a row exists or not              |
-
-### [Dokumentacja](https://github.com/o1lab/xmysql/blob/master/README.md)
