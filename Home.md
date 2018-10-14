@@ -13,10 +13,7 @@
 
 Dostępność, łatwość konfiguracji, wystarczający stopień zaawansowania. Świetnie idzie w parze z kolejnym komponentem.
 
- * **Backend dostawca REST API - REST API Provider**
-
-[o1lab/xmysql](https://github.com/o1lab/xmysql)
-🚀 One command to generate REST APIs for any MySql Database.
+ * [**Backend dostawca REST API - REST API Provider**](https://github.com/wutee/readme/wiki/DB-API)
 
  * **Backend Pośredni - Middleware Backend**
  * **WWW - Frontend**
