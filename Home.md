@@ -21,6 +21,7 @@ Dostępność, łatwość konfiguracji, wystarczający stopień zaawansowania. �
  * **Backend Pośredni - Middleware Backend**
  * **WWW - Frontend**
 
+    - [CRUD Generator](https://medium.com/ninjacodegen/how-to-generate-awesome-angular-admin-crud-apps-with-ninjacodegen-beta-c336b289ae52)
     - [Micro-frontends](https://micro-frontends.org/)
     - [React WebComponent](https://reactjs.org/docs/web-components.html)
     - [Angular6 WebComponent](https://medium.com/@tomsu/building-web-components-with-angular-elements-746cd2a38d5b)
