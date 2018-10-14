@@ -22,3 +22,6 @@ Dostępność, łatwość konfiguracji, wystarczający stopień zaawansowania. �
  * **Backend Pośredni - Middleware Backend**
  * **WWW - Frontend**
 
+[Micro-frontends](https://micro-frontends.org/)
+[Angular 5 Custom Element](https://medium.com/@tomsu/building-web-components-with-angular-elements-746cd2a38d5b)
+
