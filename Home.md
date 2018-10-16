@@ -9,6 +9,10 @@
 ## Konteneryzacja 
  ??
 
-## Technologie Backend
+## Technologie - Backend
+
+??
 
 ## Technologie - Aplikacje mobilne + Frontend
+
+??
