@@ -1,7 +1,7 @@
- Dodanie potrawy do menu restauracji
-------------------------------- ​SCENARIUSZE​--------------------------------------
+ ## Dodanie potrawy do menu restauracji
+### Scenariusze
 SCENARIUSZ GŁÓWNY
-PRE: Menadżer restauracji wybrał opcję dodawania nowej potrawy.
+**PRE:** Menadżer restauracji wybrał opcję dodawania nowej potrawy.
 1. Menadżer restauracji wybiera opcję “DODAJ”;
 2. System pyta o potwierdzenie dodania potrawy;
 3. Menadżer restauracji wybiera opcję “TAK” dla potwierdzenia dodania potrawy;
