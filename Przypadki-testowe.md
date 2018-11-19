@@ -64,7 +64,7 @@ _**Wyświetl listę restauracji**_
 2. System wyświetla listę restauracji
 
 **[DEV3]**
-**Emanuel Zarzecki, Mikołaj Trzaskowski**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**  
 _**Wyświetl dania konkretnej restauracji**_  
 PRE: Użytkownik ma wyświetloną listę restauracji.
 1. Użytkownik naciska na wybraną restaurację.
