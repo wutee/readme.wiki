@@ -63,12 +63,12 @@ _**Wyświetl listę restauracji**_
 1. Użytkownik naciska przycisk “Restaurants”.
 2. System wyświetla listę restauracji
 
-* Wyświetl dania konkretnej restauracji
-PRE: Użytkownik ma wyświetloną listę restauracji.
+**### Wyświetl dania konkretnej restauracji**
+`**PRE: Użytkownik ma wyświetloną listę restauracji.**`
 1. Użytkownik naciska na wybraną restaurację.
 2. System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
 
-* Wyświetl listę zamówień 
+**_Wyświetl listę zamówień_**
 1. Użytkownik naciska przycisk “Orders”.
 2. System wyświetla listę zamówień.
 
