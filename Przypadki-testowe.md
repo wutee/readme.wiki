@@ -63,7 +63,7 @@ _**Wyświetl listę restauracji**_
 1. Użytkownik naciska przycisk “Restaurants”.
 2. System wyświetla listę restauracji
 
-_** Wyświetl dania konkretnej restauracji**_
+_** Wyświetl dania konkretnej restauracji**_  
 PRE: Użytkownik ma wyświetloną listę restauracji.
 1. Użytkownik naciska na wybraną restaurację.
 2. System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
@@ -72,7 +72,7 @@ _**Wyświetl listę zamówień**_
 1. Użytkownik naciska przycisk “Orders”.
 2. System wyświetla listę zamówień.
 
-_**Wyświetl menu kontekstowe wybranego zamówienia**_
+_**Wyświetl menu kontekstowe wybranego zamówienia**_  
 PRE: Użytkownik ma wyświetloną listę zamówień.
 1. Użytkownik zaznacza wybrane zamówienie.
 2. System wyświetla menu kontekstowe.
