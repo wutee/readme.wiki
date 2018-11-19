@@ -64,7 +64,7 @@ _**Wyświetl listę restauracji**_
 2. System wyświetla listę restauracji
 
 _** Wyświetl dania konkretnej restauracji**_
-`**PRE: Użytkownik ma wyświetloną listę restauracji.**`
+PRE: Użytkownik ma wyświetloną listę restauracji.
 1. Użytkownik naciska na wybraną restaurację.
 2. System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
 
