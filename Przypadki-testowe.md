@@ -57,9 +57,9 @@ POST: Z koszyka został usunięte wybrane danie
 3. wyświetlanie informacji w jakim statusie jest zamówienie na stronie z zamówieniami i na stronie ze szczegółami zamówienia
 
 
-* [DEV3]
-* {Emanuel Zarzecki, Mikołaj Trzaskowski}
-* Wyświetl listę restauracji
+### **[DEV3]**
+### **Emanuel Zarzecki, Mikołaj Trzaskowski**
+_**Wyświetl listę restauracji**_
 1. Użytkownik naciska przycisk “Restaurants”.
 2. System wyświetla listę restauracji
 
