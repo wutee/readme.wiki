@@ -57,26 +57,34 @@ POST: Z koszyka został usunięte wybrane danie
 3. wyświetlanie informacji w jakim statusie jest zamówienie na stronie z zamówieniami i na stronie ze szczegółami zamówienia
 
 
-### **[DEV3]**
-### **Emanuel Zarzecki, Mikołaj Trzaskowski**
+**[DEV3]**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**
 _**Wyświetl listę restauracji**_
 1. Użytkownik naciska przycisk “Restaurants”.
 2. System wyświetla listę restauracji
 
+**[DEV3]**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**
 _**Wyświetl dania konkretnej restauracji**_  
 PRE: Użytkownik ma wyświetloną listę restauracji.
 1. Użytkownik naciska na wybraną restaurację.
 2. System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
 
+**[DEV3]**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**
 _**Wyświetl listę zamówień**_
 1. Użytkownik naciska przycisk “Orders”.
 2. System wyświetla listę zamówień.
 
+**[DEV3]**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**
 _**Wyświetl menu kontekstowe wybranego zamówienia**_  
 PRE: Użytkownik ma wyświetloną listę zamówień.
 1. Użytkownik zaznacza wybrane zamówienie.
 2. System wyświetla menu kontekstowe.
 
+**[DEV3]**
+**Emanuel Zarzecki, Mikołaj Trzaskowski**
 _**Wyświetl szczegóły wybranego zamówienia**_  
 PRE: Użytkownik ma wyświetloną listę zamówień.
 1. Użytkownik klika na wybrane zamówienie.
