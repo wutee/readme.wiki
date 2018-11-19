@@ -57,27 +57,29 @@ POST: Z koszyka został usunięte wybrane danie
 3. wyświetlanie informacji w jakim statusie jest zamówienie na stronie z zamówieniami i na stronie ze szczegółami zamówienia
 
 
-Wyświetl listę restauracji
-Użytkownik naciska przycisk “Restaurants”.
-System wyświetla listę restauracji
+* [DEV3]
+* {Emanuel Zarzecki, Mikołaj Trzaskowski}
+* Wyświetl listę restauracji
+1. Użytkownik naciska przycisk “Restaurants”.
+2. System wyświetla listę restauracji
 
-Wyświetl dania konkretnej restauracji
+* Wyświetl dania konkretnej restauracji
 PRE: Użytkownik ma wyświetloną listę restauracji.
-Użytkownik naciska na wybraną restaurację.
-System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
+1. Użytkownik naciska na wybraną restaurację.
+2. System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
 
-Wyświetl listę zamówień 
-Użytkownik naciska przycisk “Orders”.
-System wyświetla listę zamówień.
+* Wyświetl listę zamówień 
+1. Użytkownik naciska przycisk “Orders”.
+2. System wyświetla listę zamówień.
 
-Wyświetl menu kontekstowe wybranego zamówienia
+* Wyświetl menu kontekstowe wybranego zamówienia
 PRE: Użytkownik ma wyświetloną listę zamówień.
-Użytkownik zaznacza wybrane zamówienie.
-System wyświetla menu kontekstowe.
+1. Użytkownik zaznacza wybrane zamówienie.
+2. System wyświetla menu kontekstowe.
 
-Wyświetl szczegóły wybranego zamówienia
+*Wyświetl szczegóły wybranego zamówienia
 PRE: Użytkownik ma wyświetloną listę zamówień.
-Użytkownik klika na wybrane zamówienie.
-System wyświetla szczegóły zamówienia. [Komponent wyświetlający menu restauracji realizował Filip Szcześniak]
+1. Użytkownik klika na wybrane zamówienie.
+2. System wyświetla szczegóły zamówienia. [Komponent wyświetlający menu restauracji realizował Filip Szcześniak]
 
 
