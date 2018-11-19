@@ -55,3 +55,29 @@ POST: Z koszyka został usunięte wybrane danie
 1. usunięcie niepotrzebnych kart
 2. dodanie serwisów i modeli do gotowej obsługi back-endu z front-endu wygenerowanych z api swaggerowego
 3. wyświetlanie informacji w jakim statusie jest zamówienie na stronie z zamówieniami i na stronie ze szczegółami zamówienia
+
+
+Wyświetl listę restauracji
+Użytkownik naciska przycisk “Restaurants”.
+System wyświetla listę restauracji
+
+Wyświetl dania konkretnej restauracji
+PRE: Użytkownik ma wyświetloną listę restauracji.
+Użytkownik naciska na wybraną restaurację.
+System wyświetla menu wybranej restauracji. [Komponent wyświetlający menu restauracji realizował zespół: Michał Wróblewski, Mateusz Sykut]
+
+Wyświetl listę zamówień 
+Użytkownik naciska przycisk “Orders”.
+System wyświetla listę zamówień.
+
+Wyświetl menu kontekstowe wybranego zamówienia
+PRE: Użytkownik ma wyświetloną listę zamówień.
+Użytkownik zaznacza wybrane zamówienie.
+System wyświetla menu kontekstowe.
+
+Wyświetl szczegóły wybranego zamówienia
+PRE: Użytkownik ma wyświetloną listę zamówień.
+Użytkownik klika na wybrane zamówienie.
+System wyświetla szczegóły zamówienia. [Komponent wyświetlający menu restauracji realizował Filip Szcześniak]
+
+
