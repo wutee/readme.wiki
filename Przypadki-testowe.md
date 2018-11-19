@@ -16,3 +16,42 @@ PRE: Użytkownik znajduje się na stronie zamówienia
 2. Użytkownik wybiera dowolny język
 3. System zmienia nazwę pol zgodnie z wybranym poprzez Użytkownika językiem
 
+Filip Szcześniak
+KLIENT
+* [DEV4]
+* {Filip Szcześniak, Yevhen Balitskyi}
+* Wyświetl zawartość koszyka:
+1.	Klient naciska przycisk „Bucket”
+2.	System wyświetla zawartość koszyka
+
+* [DEV4]
+* {Filip Szcześniak}
+* Wyświetl szczegóły dotyczące zamówienia:
+PRE: Użytkownik jest na karcie z listą zamówień
+1.	Klient naciska na wybrane zamówienie
+2.	System wyświetla informacje o danej restauracji
+
+* [DEV4]
+* {Filip Szcześniak, Yevhen Balitskyi}
+* Dodaj danie do koszyka:
+PRE: Użytkownik ma wyświetloną listę dań z danego menu restauracji
+1.	Klient naciska na ikonę koszyka przy danym produkcie
+2.	System dodaje danie do koszyka
+3.	System podświetla fab z ikoną koszyka
+
+* [DEV4]
+* {Filip Szcześniak, Yevhen Balitskyi}
+* Usuń danie z koszyka:
+PRE: Użytkownik jest na karcie z koszykiem
+1.	Klient naciska przycisk „Usuń” przy danym daniu w koszyku
+2.	System usuwa wybrane danie z koszyka
+[jeżeli koszyk pusty]
+3.	System wyświetla informacje że koszyk jest pusty
+POST: Z koszyka został usunięte wybrane danie
+
+* [DEV4]
+* {Filip Szcześniak, Yevhen Balitskyi}
+* Dodatkowo wykonane zadania:
+1. usunięcie niepotrzebnych kart
+2. dodanie serwisów i modeli do gotowej obsługi back-endu z front-endu wygenerowanych z api swaggerowego
+3. wyświetlanie informacji w jakim statusie jest zamówienie na stronie z zamówieniami i na stronie ze szczegółami zamówienia
