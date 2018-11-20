@@ -90,8 +90,8 @@ PRE: Użytkownik ma wyświetloną listę zamówień.
 1. Użytkownik klika na wybrane zamówienie.
 2. System wyświetla szczegóły zamówienia. [Komponent wyświetlający menu restauracji realizował Filip Szcześniak]
 
-*[DEV2]
-*{Kamil Konat, Jakub Mrozowski}
+**[DEV2]**
+**{Kamil Konat, Jakub Mrozowski}**
 *Backend - zgodnie z rozmową warunkiem wystarczającym jest dostarczenie linka do heroku projektu oraz dostępów
 *Link: https://propsy-backend-v0.herokuapp.com/
 *Login: admin
