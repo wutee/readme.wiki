@@ -92,11 +92,17 @@ PRE: Użytkownik ma wyświetloną listę zamówień.
 
 **[DEV2]**
 **{Kamil Konat, Jakub Mrozowski}**
+
 *Backend - zgodnie z rozmową warunkiem wystarczającym jest dostarczenie linka do heroku projektu oraz dostępów
+
 *Link: https://propsy-backend-v0.herokuapp.com/
+
 *Login: admin
 *Hasło: admin
+
 *Wystawione api można przetestować wchodząc w link: https://propsy-backend-v0.herokuapp.com/#/admin/docs
+
 *Tam wystarczy wybrać poszczególne api i kliknąć przycisk "Try it out!"
+
 *Naprawiliśmy CORS więc nie ma potrzeby usuwania czegokolwiek z przeglądarki
 
