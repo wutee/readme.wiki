@@ -5,14 +5,14 @@
 * [DEV6]
 * {Michał Wróbelwski, Mateusz Sykut}
 * Scenariusz do testowania formularza:
-*Aplikacja wyświetla dania dla wybranego menu restauracji
+* Aplikacja wyświetla dania dla wybranego menu restauracji
 1. Klient naciska przycisk “restaurant”
 2. System wyświetla listę restauracji 
 3. Klient wybiera restauracje 
 4. System wyświetla menu danej restauracji 
 5. Klient wybiera menu
 6. System wyświetla dania 
-*Aplikacja pozwala na dodawanie i usuwanie dań z koszyka
+* Aplikacja pozwala na dodawanie i usuwanie dań z koszyka
 1. Klient naciska przycisk “restaurant”
 2. System wyświetla listę restauracji 
 3. Klient wybiera restauracje 
