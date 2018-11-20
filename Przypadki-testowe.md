@@ -2,6 +2,33 @@
 * [nazwa zespolu]
 * {wykonawcy}
 * Scenariusz
+* [DEV6]
+* {Michał Wróbelwski, Mateusz Sykut}
+* Scenariusz do testowania formularza:
+Aplikacja wyświetla dania dla wybranego menu restauracji
+1. Klient naciska przycisk “restaurant”
+2. System wyświetla listę restauracji 
+3. Klient wybiera restauracje 
+4. System wyświetla menu danej restauracji 
+5. Klient wybiera menu
+6. System wyświetla dania 
+Aplikacja pozwala na dodawanie i usuwanie dań z koszyka
+1. Klient naciska przycisk “restaurant”
+2. System wyświetla listę restauracji 
+3. Klient wybiera restauracje 
+4. System wyświetla menu danej restauracji 
+5. Klient wybiera menu
+6. System wyświetla dania 
+7. Klient naciska “Dodaj”
+8. System umieszcza danie w koszyku
+9. Klient naciska “Bucket”
+10. System wyświetla dania w koszyku 
+11. Klient naciska “Remove”
+12. System usuwa danie z koszyka 
+13. Klient naciska “Do sklepu”
+14. System wyświetla listę restauracji 
+
+
 
 * [DEV5]
 * {Anastasiia Afanasieva, Radek Hurski}
