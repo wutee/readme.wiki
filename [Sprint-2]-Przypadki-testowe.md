@@ -1,4 +1,4 @@
 # Wzór dla przypadków testowych
-* [nazwa zespolu]
-* {wykonawcy}
-* Scenariusz
+### [nazwa zespolu]
+### {wykonawcy}
+### Scenariusz
