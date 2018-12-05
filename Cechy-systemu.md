@@ -2,7 +2,7 @@
 
 ### Klient 
  * pozwalać klientowi na złożenie zamówienia
- * umożliwiać zweryfikowanie menu oraz cen.
+ * ✅umożliwiać zweryfikowanie menu oraz cen.
  * umożliwiać wybranie sposobu płatności.
  * umożliwiać wybranie odpowiedniej restauracji.
  * pozwalać klientowi na ocenianie realizacji zamówienia.
@@ -12,15 +12,15 @@
  * gwarantować bezpieczeństwo transakcji pieniężnych.
 
 ### Meneder sieci
- * pozwalać menedżerowi sieci na zarządzanie restauracjami.
- * pozwalać na dodanie restauracji.
- * pozwalać na usunięcie restauracji.
- * pozwalać na edycję danych restauracji.
- * pozwalać menedżerowi sieci na modyfikację menu.
- * umożliwiać menedżerowi sieci zarządzanie pracownikami restauracji.
- * umożliwiać przydzielanie pracownika do restauracji.
- * umożliwiać dodawanie pracownika do bazy.
- * umożliwiać zwalnianie pracownika.
+ * ✅pozwalać menedżerowi sieci na zarządzanie restauracjami.
+ * ✅pozwalać na dodanie restauracji.
+ * ✅pozwalać na usunięcie restauracji.
+ * ✅pozwalać na edycję danych restauracji.
+ * ✅pozwalać menedżerowi sieci na modyfikację menu.
+ * ✅umożliwiać menedżerowi sieci zarządzanie pracownikami restauracji.
+ * ✅umożliwiać przydzielanie pracownika do restauracji.
+ * ✅umożliwiać dodawanie pracownika do bazy.
+ * ✅umożliwiać zwalnianie pracownika.
  * umożliwiać menedżerowi sieci zarządzanie partnerami biznesowymi.
  * umożliwiać menedżerowi sieci zarządzanie finansami sieci restauracji.
 
