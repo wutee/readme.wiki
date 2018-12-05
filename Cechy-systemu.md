@@ -4,7 +4,7 @@
  * pozwalać klientowi na złożenie zamówienia
  * ✅umożliwiać zweryfikowanie menu oraz cen.
  * umożliwiać wybranie sposobu płatności.
- * umożliwiać wybranie odpowiedniej restauracji.
+ * ✅umożliwiać wybranie odpowiedniej restauracji.
  * pozwalać klientowi na ocenianie realizacji zamówienia.
  * pozwalać na zgłoszenie reklamacji.
  * pozwalać klientowi na weryfikację stanu zamówienia.
