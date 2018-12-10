@@ -45,7 +45,7 @@
  * umożliwiać dostawcy kontakt z klientem.
 
 ### Wszyscy 
- * być dostępny w polskie i angielskiej wersji językowej.
+ * ✅być dostępny w polskie i angielskiej wersji językowej.
  * wykonywać przekierowanie do bezpiecznego systemu bankowego.
  * pozwalać na zgłaszanie błędów aplikacji.
 
