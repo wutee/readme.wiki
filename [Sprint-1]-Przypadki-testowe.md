@@ -54,6 +54,7 @@ KLIENT
 * [DEV4]
 * {Filip Szcześniak}
 * Wyświetl szczegóły dotyczące zamówienia:
+
 PRE: Użytkownik jest na karcie z listą zamówień
 1.	Klient naciska na wybrane zamówienie
 2.	System wyświetla informacje o danej restauracji
@@ -61,6 +62,7 @@ PRE: Użytkownik jest na karcie z listą zamówień
 * [DEV4]
 * {Filip Szcześniak, Yevhen Balitskyi}
 * Dodaj danie do koszyka:
+
 PRE: Użytkownik ma wyświetloną listę dań z danego menu restauracji
 1.	Klient naciska na ikonę koszyka przy danym produkcie
 2.	System dodaje danie do koszyka
@@ -69,11 +71,13 @@ PRE: Użytkownik ma wyświetloną listę dań z danego menu restauracji
 * [DEV4]
 * {Filip Szcześniak, Yevhen Balitskyi}
 * Usuń danie z koszyka:
+
 PRE: Użytkownik jest na karcie z koszykiem
 1.	Klient naciska przycisk „Usuń” przy danym daniu w koszyku
 2.	System usuwa wybrane danie z koszyka
 [jeżeli koszyk pusty]
 3.	System wyświetla informacje że koszyk jest pusty
+
 POST: Z koszyka został usunięte wybrane danie
 
 * [DEV4]
