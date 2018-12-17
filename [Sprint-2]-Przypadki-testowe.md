@@ -3,7 +3,6 @@
 ### {wykonawcy}
 ### Scenariusz
 
-**Scenariusz**
 **[DEV3]**
 **Michał Wróblewski , Mateusz Sykut**  
 **Szukanie najbliższej restauracji**
@@ -36,10 +35,10 @@ PRE: Klient ma wyświetloną menu kontekstowe wybranego zamówienia
 5. System powinien dodać zedytowana zamówienie do bazy (Problem po stronie backendu)
 
 **DOSTAWCA**
-**Scenariusz**
+
 **[DEV3]**
 **Michał Wróblewski , Mateusz Sykut**  
-**Dodanie jakiejkolwiek mapy **
+**Dodanie jakiejkolwiek mapy**
 **PRE: Dostawca posiada listę zamówień**
 1. Dostawca wybiera zakładkę "Orders"
 2. System wyświetla listę zamówień klienta.
