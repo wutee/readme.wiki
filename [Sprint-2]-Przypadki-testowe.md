@@ -37,6 +37,7 @@ PRE: Klient ma wyświetloną menu kontekstowe wybranego zamówienia
 **[DEV4]**
 **Filip Szcześniak**  
 _**Oceń wybrane zamówienie**_ 
+
 PRE: użytkownik znajduje się na stronie ze szczegółami zamówienia
 1. Użytkownik klika na przycisk "Dodaj komentarz"
 2. System wyświetla formularz z gwiazdkami do oceny (czasu, jakości i ceny) i pole tekstowe do wpisania komentarza.
