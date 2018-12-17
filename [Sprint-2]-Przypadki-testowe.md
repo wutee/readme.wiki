@@ -3,6 +3,13 @@
 ### {wykonawcy}
 ### Scenariusz
 
+Scenariusz
+[DEV3] Michał Wróblewski, Mateusz Sykut
+Szukanie najbliższej restauracji
+1. Klient wybiera zakładkę "Map"
+2. System pobiera lokalizację klienta i wyświetla na mapie najbliższą restaurację.
+
+
 **[DEV3]**
 **Emanuel Zarzecki, Mikołaj Trzaskowski**  
 _**Wyświetl listę wszystkich zamówień klienta**_
@@ -28,6 +35,15 @@ PRE: Klient ma wyświetloną menu kontekstowe wybranego zamówienia
 5. System powinien dodać zedytowana zamówienie do bazy (Problem po stronie backendu)
 
 **DOSTAWCA**
+Scenariusz
+[DEV3] Michał Wróblewski, Mateusz Sykut
+Dodanie jakiejkolwiek mapy 
+PRE: Dostawca posiada listę zamówień
+1. Dostawca wybiera zakładkę "Orders"
+2. System wyświetla listę zamówień klienta.
+3. Dostawca wybiera zamówienie i naciska "mapa"
+4. System wyświetla mapę z zaznaczoną trasą od obecnej lokalizacji dostawcy, do restauracji.
+
 
 **[DEV3]**
 **Emanuel Zarzecki, Mikołaj Trzaskowski**  
