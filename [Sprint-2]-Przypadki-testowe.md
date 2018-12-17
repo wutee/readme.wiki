@@ -45,6 +45,47 @@ PRE: użytkownik znajduje się na stronie ze szczegółami zamówienia
 4. System wysyła dane do serwera
 5. System zamyka formularz i wyświetla informacje że komentarz został zapisany.
 
+**[DEV4]**
+**Filip Szcześniak**  
+_**Wybór płatności zamówienia**_ 
+
+PRE: użytkownik znajduje się na stronie z formularzem danych osobowych do zamówienia
+1. Użytkownik klika na przycisk "Zamów"
+2. System wyświetla stronę z 4 opcjami do wyboru (karta kredytowa, przelew, zapłata przy odbiorze, punkty lojalnościowe)
+
+[ALT - użytkownik wybiera opcję karty kredytowej]
+
+3.1 Użytkownik wybiera opcję karty kredytowej
+
+3.2 System wyświetla formularz do uzupełnienia (numer karty kredytowej, cvv, data ważności karty)
+
+3.3 Użytkownik wypełnia pola formularza.
+
+3.4 System wyświetla przycisk "Zamów"
+
+3.5 Użytkownik klika na przycisk "Zamów"
+
+[ALT - użytkownik wybiera opcję przelewu]
+
+3.1 Użytkownik wybiera opcję przelewu
+
+3.2 System wyświetla link na zewnętrzny system płatniczy
+
+3.3 Użytkownik klika na link i zostaje przekierowany zewnętrzny serwer
+
+[ALT - użytkownik wybiera opcję płatności przy odbiorze]
+
+3.1 Użytkownik wybiera opcję płatności przy odbiorze
+
+3.2 System wyświetla przycisk "Zamów"
+
+3.3 Użytkownik klika na przycisk "Zamów"
+
+4. System wysyła dane na serwer.
+5. System przekierowuje na stronę z zamówieniami.
+
+POST: Na serwerze zostaje zapisane informacje o zamówieniu
+
 **DOSTAWCA**
 
 **[DEV3]**
