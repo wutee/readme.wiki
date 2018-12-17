@@ -3,9 +3,9 @@
 ### {wykonawcy}
 ### Scenariusz
 
-Scenariusz
+**Scenariusz**
 **[DEV3]**
-**Michał Wróblewski, Mateusz Sykut**
+**Michał Wróblewski , Mateusz Sykut**  
 **Szukanie najbliższej restauracji**
 1. Klient wybiera zakładkę "Map"
 2. System pobiera lokalizację klienta i wyświetla na mapie najbliższą restaurację.
@@ -38,7 +38,7 @@ PRE: Klient ma wyświetloną menu kontekstowe wybranego zamówienia
 **DOSTAWCA**
 **Scenariusz**
 **[DEV3]**
-**Michał Wróblewski, Mateusz Sykut**
+**Michał Wróblewski , Mateusz Sykut**  
 **Dodanie jakiejkolwiek mapy **
 **PRE: Dostawca posiada listę zamówień**
 1. Dostawca wybiera zakładkę "Orders"
