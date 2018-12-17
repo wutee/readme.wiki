@@ -34,6 +34,16 @@ PRE: Klient ma wyświetloną menu kontekstowe wybranego zamówienia
 4. Klient klika przycisk “MAKE AN ORDER”
 5. System powinien dodać zedytowana zamówienie do bazy (Problem po stronie backendu)
 
+**[DEV4]**
+**Filip Szcześniak**  
+_**Oceń wybrane zamówienie**_ 
+PRE: użytkownik znajduje się na stronie ze szczegółami zamówienia
+1. Użytkownik klika na przycisk "Dodaj komentarz"
+2. System wyświetla formularz z gwiazdkami do oceny (czasu, jakości i ceny) i pole tekstowe do wpisania komentarza.
+3. Użytkownik klika przycisk "zapisz" 
+4. System wysyła dane do serwera
+5. System zamyka formularz i wyświetla informacje że komentarz został zapisany.
+
 **DOSTAWCA**
 
 **[DEV3]**
