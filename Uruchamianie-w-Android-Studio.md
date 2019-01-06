@@ -38,7 +38,7 @@ Failed to find 'JAVA_HOME' environment variable. Try setting it manually.
         
         cordova build android exited with exit code 1.
 ```
-Uruchomienie z opcją `--verbose` da nam informację, że Androidowy projekt został pomyślnie utworzony:
+Uruchomienie z opcją `--verbose` da nam informację, że mimo wszystko Androidowy projekt został pomyślnie utworzony:
 ```
 (...)
 Prepared android project successfully
