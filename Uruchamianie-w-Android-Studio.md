@@ -7,6 +7,7 @@
 1. Wywołaj
 ```
 ionic cordova build android
+_(przypuszczalnie zakończy się błędem związanym ze zmienną środowiskową `JAVA_HOME`, zignoruj to)_
 ```
 2. Uruchom Android Studio
 3. Zaimportuj projekt z
@@ -14,10 +15,12 @@ ionic cordova build android
 propsy-mobile-client/platforms/android
 ```
 4. Zainstaluj brakujące zależności itp.
+_(prawdopodobnie pojawią się błędy związane z minimalną wersją SDK, zignoruj to)_
 5. Stwórz konfigurację do uruchamiania:
 * `Defaults` -> `Android App`
 * Module: `app`
-## Dodatkowe inforacje
+6. Uruchom aplikację
+## Informacje dodatkowe
 * Polecenie
 ```
 ionic cordova build android
