@@ -3,7 +3,7 @@
 * Android Studio 3.2.1
 * Java 10.0.2
 
-## Krótko:
+## Instrukcja:
 1. Wywołaj
 ```
 ionic cordova build android
