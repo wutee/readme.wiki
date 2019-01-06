@@ -16,7 +16,9 @@ _(przypuszczalnie zakończy się błędem związanym ze zmienną środowiskową 
 propsy-mobile-client/platforms/android
 ```
 4. Zainstaluj brakujące zależności itp.
+
 _(prawdopodobnie pojawią się błędy związane z minimalną wersją SDK, zignoruj to)_
+
 5. Stwórz konfigurację do uruchamiania:
 * `Defaults` -> `Android App`
 * Module: `app`
