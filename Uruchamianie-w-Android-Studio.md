@@ -23,8 +23,9 @@ _(prawdopodobnie pojawią się błędy związane z minimalną wersją SDK, zigno
 * `Defaults` -> `Android App`
 * Module: `app`
 6. Uruchom aplikację
+
 ## Informacje dodatkowe
-* Polecenie
+Polecenie
 ```
 ionic cordova build android
 ```
