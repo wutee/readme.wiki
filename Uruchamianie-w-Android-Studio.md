@@ -7,8 +7,9 @@
 1. Wywołaj
 ```
 ionic cordova build android
-_(przypuszczalnie zakończy się błędem związanym ze zmienną środowiskową `JAVA_HOME`, zignoruj to)_
 ```
+_(przypuszczalnie zakończy się błędem związanym ze zmienną środowiskową `JAVA_HOME`, zignoruj to)_
+
 2. Uruchom Android Studio
 3. Zaimportuj projekt z
 ```
